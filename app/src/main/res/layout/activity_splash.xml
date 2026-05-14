@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Newspaper-style Splash Screen -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/news_dark">
+
+    <!-- Decorative vertical lines (newspaper column feel) -->
+    <LinearLayout
+        android:id="@+id/llColumns"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="horizontal"
+        android:alpha="0.05">
+        <View android:layout_width="1dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@android:color/white"/>
+        <View android:layout_width="1dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@android:color/white"/>
+        <View android:layout_width="1dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@android:color/white"/>
+        <View android:layout_width="1dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@android:color/white"/>
+        <View android:layout_width="1dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@android:color/white"/>
+    </LinearLayout>
+
+    <!-- Center Content -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="32dp">
+
+        <!-- BREAKING NEWS Banner -->
+        <TextView
+            android:id="@+id/tvBreaking"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="⬛ BREAKING NEWS ⬛"
+            android:textColor="@color/news_red"
+            android:textSize="13sp"
+            android:letterSpacing="0.3"
+            android:textStyle="bold"
+            android:fontFamily="serif"
+            android:alpha="0"/>
+
+        <!-- Divider Line -->
+        <View
+            android:id="@+id/dividerTop"
+            android:layout_width="0dp"
+            android:layout_height="2dp"
+            android:layout_marginTop="10dp"
+            android:background="@android:color/white"/>
+
+        <!-- Newspaper Name -->
+        <TextView
+            android:id="@+id/tvNewspaperName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="THE DAILY WIRE"
+            android:textColor="@android:color/white"
+            android:textSize="42sp"
+            android:textStyle="bold"
+            android:fontFamily="serif"
+            android:letterSpacing="0.1"
+            android:alpha="0"/>
+
+        <!-- Tagline -->
+        <TextView
+            android:id="@+id/tvTagline"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="YOUR WORLD. YOUR NEWS."
+            android:textColor="#AAAAAA"
+            android:textSize="11sp"
+            android:letterSpacing="0.4"
+            android:alpha="0"/>
+
+        <!-- Bottom Divider -->
+        <View
+            android:id="@+id/dividerBottom"
+            android:layout_width="0dp"
+            android:layout_height="2dp"
+            android:layout_marginTop="10dp"
+            android:background="@color/news_red"/>
+
+        <!-- Loading Dots -->
+        <LinearLayout
+            android:id="@+id/llDots"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="40dp"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:alpha="0">
+
+            <View android:id="@+id/dot1"
+                android:layout_width="10dp" android:layout_height="10dp"
+                android:layout_marginEnd="6dp"
+                android:background="@color/news_red"/>
+            <View android:id="@+id/dot2"
+                android:layout_width="10dp" android:layout_height="10dp"
+                android:layout_marginEnd="6dp"
+                android:background="@android:color/white"/>
+            <View android:id="@+id/dot3"
+                android:layout_width="10dp" android:layout_height="10dp"
+                android:background="@color/news_red"/>
+        </LinearLayout>
+
+    </LinearLayout>
+
+</FrameLayout>

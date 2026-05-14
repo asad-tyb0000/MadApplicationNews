@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "205377610826",
+    "project_id": "mad-eval-2859d",
+    "storage_bucket": "mad-eval-2859d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:205377610826:android:a738af926f3189e7cff2b3",
+        "android_client_info": {
+          "package_name": "com.example.madevaluationfinals"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBIj73spQV5GqU5LHvaAjfPSBwKc6ZROT8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

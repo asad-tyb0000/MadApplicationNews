@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base theme -->
+    <style name="Theme.MADEvaluationFinals" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/news_red</item>
+        <item name="colorPrimaryVariant">@color/news_red_dark</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+        <item name="colorSecondary">@color/news_accent</item>
+        <item name="colorOnSecondary">@android:color/white</item>
+        <item name="android:statusBarColor">@color/news_dark</item>
+        <item name="android:navigationBarColor">@color/news_dark</item>
+    </style>
+
+    <!-- AppCompat theme for Splash/News/Detail -->
+    <style name="Theme.MADEvaluationFinals.AppCompat" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/news_red</item>
+        <item name="colorPrimaryVariant">@color/news_red_dark</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+        <item name="colorSecondary">@color/news_accent</item>
+        <item name="colorOnSecondary">@android:color/white</item>
+        <item name="android:statusBarColor">@color/news_dark</item>
+        <item name="android:navigationBarColor">@color/news_dark</item>
+    </style>
+
+    <!-- Splash - fully dark/immersive -->
+    <style name="Theme.MADEvaluationFinals.Splash" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="android:windowBackground">@color/news_dark</item>
+        <item name="android:statusBarColor">@color/news_dark</item>
+        <item name="android:navigationBarColor">@color/news_dark</item>
+        <item name="colorPrimary">@color/news_red</item>
+    </style>
+</resources>
